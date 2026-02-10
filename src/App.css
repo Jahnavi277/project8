@@ -1,0 +1,115 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+
+
+.app .login-container label,.app .signup-container label{
+ 
+  
+
+ 
+color: black;
+  display: inline-flex;
+align-items: center;
+cursor: pointer;  
+margin-left:2px ;
+
+
+}
+.app .login-container h2,.app .signup-container h2{
+  text-align: center;
+}
+.icon{
+ height:20px;
+  width:20px;
+  border-radius: 8px;
+}
+body{
+  background: linear-gradient(90deg,#db90af, rgb(165, 123, 205));
+}
+
+input[type="email"]{
+  padding:10px;
+  padding-left: 50px;
+}
+input[type="{toggle password}"]{
+  padding:10px;
+   padding-left: 50px;
+}
+ 
+  /* Full page background (already gradient in your case) */
+.app {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* LOGIN CARD */
+.login-container,
+.signup-container {
+  width: 360px;
+  padding: 35px 30px;
+  background: linear-gradient(90deg,rgb(185, 118, 168),rgb(145, 111, 199));
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  box-shadow: 0px 15px 35px  rgba(239, 225, 225, 0.2);
+  text-align: center;
+}
+
+/* wrapper for icon + input */
+.input-group {
+  position: relative;
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+/* left icon inside input */
+.input-group .icon,
+.input-group .left-icon {
+  position: absolute;
+  top: 50%;
+  left: 15px;
+  transform: translateY(-50%);
+  height: 20px;
+  width: 20px;
+  pointer-events: none;
+}
+
+/* right icon (password toggle) */
+.input-group .right-icon {
+  position: absolute;
+  top: 50%;
+  right: 15px;
+  transform: translateY(-50%);
+  height: 20px;
+  width: 20px;
+  cursor: pointer;
+}
+
+/* input field styling */
+.input-group input {
+  width: 100%;
+  padding: 12px 45px; /* space for icons */
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: #3e3e3e;
+  color: #fff;
+  font-size: 14px;
+}
+
+/* placeholder color */
+.input-group input::placeholder {
+  color: #aaa;
+}
+* {
+  box-sizing: border-box;
+}
+.input-group input {
+  background: rgb(112, 52, 72);   /* dark gray */
+}
